@@ -6,7 +6,7 @@
 
 微信最好先关注测试号：
 
-![二维码](https://img.mukewang.com/5a2c8d0800012baf02480202.png)
+![二维码](https://img.mukewang.com/59f07a9d00011e1703100220.jpg)
 
 微信体验网址：
 
